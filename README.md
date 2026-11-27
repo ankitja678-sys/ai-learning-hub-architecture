@@ -487,7 +487,7 @@ AI Learning Hub follows a modern full-stack Next.js architecture.
 
 ---
 
-# 📦 Project Structure
+
 
 ```text
 ai-learning-hub/
